@@ -594,6 +594,10 @@ ingress:
 # These are development defaults. For production, override via --set or
 # use existingSecret references. Never commit real credentials here.
 secrets:
+  # Set to false to skip rendering the static Secret entirely (e.g. when the
+  # Secret is supplied externally, outside externalSecrets, such as by ESO
+  # managed elsewhere or manually).
+  create: true
   jwtSecret: ""
   s3AccessKey: ""
   s3SecretKey: ""
